@@ -1,0 +1,8 @@
+{
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y netcat-openbsd",
+  "customizations": {
+    "vscode": {
+      "extensions": ["golang.go"]
+    }
+  }
+}
